@@ -1,0 +1,15 @@
+2026/12/22-18:06:05.729 679a Creating DB /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_fontvs.com_0.indexeddb.leveldb since it was missing.
+2026/12/22-18:06:05.745 679a Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_fontvs.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/22-18:06:12.209 679a Level-0 table #5: started
+2026/12/22-18:06:12.301 679a Level-0 table #5: 1194312 bytes OK
+2026/12/22-18:06:12.306 679a Delete type=0 #3
+2026/12/22-18:06:12.411 679a Level-0 table #7: started
+2026/12/22-18:06:12.616 679a Level-0 table #7: 1451803 bytes OK
+2026/12/22-18:06:12.621 679a Delete type=0 #4
+2026/12/22-18:06:12.677 679a Compacting 1@1 + 1@2 files
+2026/12/22-18:06:13.252 679a Generated table #8@1: 37042 keys, 2185154 bytes
+2026/12/22-18:06:13.293 679a Generated table #9@1: 7479 keys, 423484 bytes
+2026/12/22-18:06:13.293 679a Compacted 1@1 + 1@2 files => 2608638 bytes
+2026/12/22-18:06:13.296 679a compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/12/22-18:06:13.296 679a Delete type=2 #7
+2026/12/22-18:06:13.296 679a Delete type=2 #5

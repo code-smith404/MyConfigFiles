@@ -1,0 +1,6 @@
+2026/12/18-19:48:51.702 5f3e Creating DB /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_platform.kimi.ai_0.indexeddb.leveldb since it was missing.
+2026/12/18-19:48:51.896 5f3e Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_platform.kimi.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/18-19:54:16.046 5f2a Level-0 table #5: started
+2026/12/18-19:54:16.059 5f2a Level-0 table #5: 910 bytes OK
+2026/12/18-19:54:16.069 5f2a Delete type=0 #3
+2026/12/18-19:54:16.069 5f2a Manual compaction at level-0 from (begin) .. (end); will stop at (end)

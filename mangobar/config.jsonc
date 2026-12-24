@@ -1,0 +1,68 @@
+// mangobar · dusk "simple" look
+// Flat, quiet, icon-led. Colours/sizing live in style.css next to this file.
+{
+    "layer": "top",
+    "height": 28,
+    "buffer-scale": 1,
+    "sys-interval": 2,
+    "gtk-icon-theme-name": "Papirus-Dark",
+
+    // left: workspaces · center: focused window · right: essentials only
+    "modules-left": [
+        "workspaces"
+    ],
+    "modules-center": [
+        "window"
+    ],
+    "modules-right": [
+        "backlight",
+        "pulseaudio",
+        "battery",
+        "clock#date",
+        "clock#time",
+        "tray"
+    ],
+
+    "workspaces": {
+        "hide-empty": true,
+        "overview-label": "overview",
+        "on-click": "activate",
+        "on-click-right": "toggle"
+    },
+    "window": {
+        "format": "{}",
+        "max-length": 320
+    },
+
+    "network": {
+        "format": "{icon} {ifname}",
+        "format-wifi": "{icon}",
+        "icon-wifi": "󰖩",
+        "format-ethernet": "{icon} {ifname}",
+        "format-disconnected": "{icon}",
+        "format-alt": "↓{down}  ↑{up}",
+        "interval": 3
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰝟 {volume}%",
+        "icons": ["󰕿", "󰕾"],
+        "scroll-step": 5,
+        "max-volume": 150,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        
+
+    },
+
+    "battery": {
+        "format": "{icon} {percent}%"
+    },
+
+    "clock#date": {
+        "format": "{:L%a %d %b}"
+    },
+    "clock#time": {
+        "format": "{:L%H:%M}"
+    }
+}

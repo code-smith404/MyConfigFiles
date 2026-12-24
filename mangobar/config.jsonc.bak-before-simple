@@ -1,0 +1,92 @@
+// mangobar - yami look
+//
+// Flat, square, one accent. Labels are plain words (cpu / mem / vol / lck / bat)
+// instead of Nerd Font icons, because the bar uses Tiny5, yami's pixel font
+// (Tiny5 has no icon glyphs). Colours and sizing live in style.css next to this file.
+{
+    "layer": "top",
+    "height": 32,
+    "buffer-scale": 1,
+    "sys-interval": 2,
+    "gtk-icon-theme-name": "Papirus-Dark",
+
+    "modules-left": [
+        "workspaces",
+        "layout",
+        "window"
+    ],
+    "modules-center": [],
+    "modules-right": [
+        "cpu",
+        "memory",
+        "network",
+        "pulseaudio",
+        "backlight",
+        "battery",
+        "clock#date",
+        "clock#time",
+        "tray"
+    ],
+
+    "workspaces": {
+        "hide-empty": false,
+        "overview-label": "OVERVIEW",
+        "on-click": "activate",
+        "on-click-right": "toggle"
+    },
+    "layout": {
+        "format": "[{}]"
+    },
+    "window": {
+        "format": "{}",
+        "max-length": 380
+    },
+
+    "cpu": {
+        "format": "cpu {usage}%",
+        "interval": 2,
+        "on-click": "foot -e top"
+    },
+    "memory": {
+        "format": "mem {}%",
+        "interval": 3
+    },
+
+    "network": {
+        "format": "net {ifname}",
+        "format-wifi": "wifi {ssid}",
+        "format-ethernet": "eth {ifname}",
+        "format-disconnected": "offline",
+        "format-alt": "down {down}  up {up}",
+        "interval": 3
+    },
+
+    "pulseaudio": {
+        "format": "vol {volume}%",
+        "format-muted": "vol mute",
+        "scroll-step": 5,
+        "max-volume": 150,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+    },
+
+    "backlight": {
+        "format": "lck {percent}%",
+        "scroll-step": 2
+    },
+
+    "battery": {
+        "format": "bat {percent}%"
+    },
+
+    "clock#date": {
+        "format": "{:L%a %d %b}"
+    },
+    "clock#time": {
+        "format": "{:L%H:%M}"
+    },
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 6
+    }
+}

@@ -1,0 +1,62 @@
+// mangobar config - Yami-inspired (pixel/dark/graphite + red accent)
+{
+  "layer": "top",
+  "height": 30,
+  "buffer-scale": 1,
+
+  "modules-left": [
+    "workspaces",
+    "layout",
+    "window"
+  ],
+  "modules-center": [],
+  "modules-right": [
+    "network",
+    "cpu",
+    "memory",
+    "pulseaudio",
+    "clock#date",
+    "clock#time"
+  ],
+
+  "workspaces": {
+    "hide-empty": false,
+    "overview-label": "[OV]",
+    "on-click": "activate",
+    "on-click-right": "toggle"
+  },
+  "layout": {
+    "format": "[{}]"
+  },
+  "window": {
+    "format": "{}"
+  },
+  "network": {
+    "format": "NET {ifname}",
+    "format-wifi": "WIFI {signal} {ssid}",
+    "format-disconnected": "NET --",
+    "icon-wifi": "W",
+    "icon-ethernet": "E",
+    "icon-disconnected": "X",
+    "signal-icons": ["-", ".", ":", "=", "#"],
+    "format-alt": "DN {down} UP {up}"
+  },
+  "cpu": {
+    "format": "CPU {load}%"
+  },
+  "memory": {
+    "format": "MEM {}%"
+  },
+  "pulseaudio": {
+    "format": "VOL {volume}%",
+    "format-muted": "VOL MUTE",
+    "scroll-step": 5,
+    "max-volume": 150
+  },
+  "clock#date": {
+    "format": "{:L%a %b %d}"
+  },
+  "clock#time": {
+    "format": "{:L%H:%M}"
+  }
+}

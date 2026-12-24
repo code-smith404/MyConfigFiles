@@ -1,0 +1,18 @@
+2026/12/22-17:24:52.609 aac Creating DB /home/code_smith/.config/net.imput.helium/Default/WebStorage/34/IndexedDB/indexeddb.leveldb since it was missing.
+2026/12/22-17:24:52.623 aac Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/WebStorage/34/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/12/22-17:24:52.724 aab Level-0 table #5: started
+2026/12/22-17:24:52.729 aab Level-0 table #5: 663 bytes OK
+2026/12/22-17:24:52.732 aab Delete type=0 #3
+2026/12/22-17:24:52.732 aab Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/22-17:25:19.590 ab0 Level-0 table #7: started
+2026/12/22-17:25:19.624 ab0 Level-0 table #7: 249 bytes OK
+2026/12/22-17:25:19.652 ab0 Delete type=0 #4
+2026/12/22-17:25:19.652 aac Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/12/22-17:25:19.652 aac Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x00\x00\x002\x02\x02\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 26 : 0
+2026/12/22-17:25:19.652 aac Compacting 1@1 + 1@2 files
+2026/12/22-17:25:19.667 aac Generated table #8@1: 9 keys, 417 bytes
+2026/12/22-17:25:19.667 aac Compacted 1@1 + 1@2 files => 417 bytes
+2026/12/22-17:25:19.690 aac compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/22-17:25:19.690 aac Delete type=2 #7
+2026/12/22-17:25:19.690 aac Delete type=2 #5
+2026/12/22-17:25:19.690 aac Manual compaction at level-1 from '\x00\x00\x00\x002\x02\x02\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 26 : 0 .. (end); will stop at (end)

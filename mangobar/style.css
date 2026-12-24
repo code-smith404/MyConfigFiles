@@ -1,0 +1,119 @@
+/* =========================================================
+ * mangobar · yami look — preset "dusk" (simple)
+ *
+ * Quiet dark strip, monochrome text, one purple accent.
+ * Font: Terminess Nerd Font Mono — same family as foot/tide.
+ *
+ * Supported CSS subset: color, background(-color), padding,
+ * margin, border-radius, min-width, font-family/size/weight.
+ * No borders, no opacity, no per-module font sizes.
+ * ========================================================= */
+
+@define-color bg         #0d0a0f;
+@define-color panel      #151019;
+@define-color surface    #1f1925;
+@define-color surface_hi #2c2335;
+@define-color border     #382759;
+@define-color accent     #8a5cf0;
+@define-color bright     #ba9bff;
+@define-color warn       #ffaa28;
+@define-color text       #e6dee5;
+@define-color text_dim   #8c7d8f;
+@define-color text_faint #615362;
+@define-color white      #ffffff;
+
+/* ---------- global ---------- */
+* {
+    font-family: "Terminess Nerd Font Mono";
+    font-size: 16px;
+    font-weight: normal;
+    color: @text;
+    background-color: @bg;
+    padding: 0px 6px;
+    margin: 0px;
+    border-radius: 0px;
+}
+
+/* ---------- strip ---------- */
+#bar {
+    background-color: #0d0a0f;
+    padding: 0px;
+    margin: 0px;
+}
+#bar.sel {
+    background-color: #0d0a0f;
+}
+
+/* ---------- workspaces: just numbers; active gets one accent circle ---------- */
+#tags {
+    background-color: @bg;
+    color: @text_dim;
+    padding: 0px 6px;
+    margin: 0px;
+    border-radius: 0px;
+}
+#tags.occupied {
+    background-color: @bg;
+    color: @text_dim;
+}
+#tags.active {
+    background-color: @accent;
+    color: @white;
+}
+#tags.urgent {
+    background-color: @warn;
+    color: @bg;
+}
+#tags.empty {
+    background-color: @bg;
+    color: @text_faint;
+}
+
+#overview {
+    background-color: @accent;
+    color: @white;
+    border-radius: 0px;
+}
+
+/* ---------- centred window title ---------- */
+#title {
+    background-color: @bg;
+    color: @text_dim;
+    padding: 0px 12px;
+}
+
+/* ---------- right: network · volume · battery · date · time ---------- */
+#network,
+#volume,
+#battery,
+#clock {
+    background-color: @bg;
+    color: @text;
+    padding: 0px 7px;
+}
+#clock.date {
+    color: @text_dim;
+}
+#network.disconnected {
+    color: @warn;
+}
+#tray {
+    background-color: none;
+    padding: 0px 4px;
+}
+
+/* ---------- right-click menu ---------- */
+menu {
+    background-color: @panel;
+    border-color: @border;
+    border-radius: 8px;
+    font-size: 15px;
+}
+menuitem {
+    color: @text;
+    background-color: @panel;
+}
+menuitem:hover {
+    background-color: @accent;
+    color: @white;
+}

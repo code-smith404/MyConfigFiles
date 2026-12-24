@@ -1,0 +1,165 @@
+/* ============================================================
+ * rofi - clean "dusk" theme
+ *
+ * Flat dark panel, one purple accent, quiet typography.
+ * Palette and font match mangobar's simple dusk look:
+ * bg #0d0a0f · panel #151019 · surface #1f1925 · border #382759
+ * accent #8a5cf0 · text #e6dee5 · dim #8c7d8f
+ * ============================================================ */
+
+* {
+    bg:            #0d0a0f;
+    panel:         #151019;
+    surface:       #1f1925;
+    surface-hi:    #2c2335;
+    line:          #382759;
+    fg:            #e6dee5;
+    fg-dim:        #8c7d8f;
+    fg-faint:      #615362;
+    accent:        #8a5cf0;
+    accent-hi:     #ba9bff;
+    accent-fg:     #ffffff;
+    urgent:        #ffaa28;
+}
+
+window {
+    transparency:     "real";
+    location:         center;
+    anchor:           center;
+    width:            560px;
+    border:           1px;
+    border-color:     @line;
+    border-radius:    10px;
+    background-color: @panel;
+    padding:          14px;
+    spacing:          10px;
+    children:         [ inputbar, listview, mode-switcher ];
+    shadow-color:     rgba(0, 0, 0, 45%);
+    shadow-size:      16px;
+    shadow-offset-x:  0px;
+    shadow-offset-y:  6px;
+}
+
+inputbar {
+    background-color: @surface;
+    border:           0px;
+    border-radius:    8px;
+    padding:          10px 12px;
+    spacing:          8px;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    background-color: transparent;
+    text-color:        @accent-hi;
+    padding:           0 2px 0 0;
+}
+
+entry {
+    background-color:  transparent;
+    placeholder:       "Search...";
+    placeholder-color: @fg-faint;
+    text-color:        @fg;
+    cursor:            text;
+}
+
+overlay {
+    background-color: transparent;
+}
+
+case-indicator {
+    background-color: transparent;
+    text-color:       @fg-dim;
+}
+
+listview {
+    background-color: transparent;
+    lines:            8;
+    columns:          1;
+    spacing:          2px;
+    scrollbar:        false;
+    fixed-height:     false;
+    dynamic:          true;
+    cycle:            true;
+}
+
+element {
+    background-color: transparent;
+    text-color:       @fg;
+    padding:          8px 10px;
+    spacing:          10px;
+    border-radius:    6px;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+element selected.normal {
+    background-color: @accent;
+    text-color:       @accent-fg;
+}
+
+element selected.active {
+    background-color: @accent;
+    text-color:       @accent-fg;
+}
+
+element selected.urgent {
+    background-color: @urgent;
+    text-color:       @bg;
+}
+
+element-icon {
+    size:            22px;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+    vertical-align:   0.5;
+}
+
+mode-switcher {
+    background-color: transparent;
+    spacing:          6px;
+}
+
+button {
+    background-color: transparent;
+    text-color:       @fg-dim;
+    border:           0px;
+    border-radius:    6px;
+    padding:          6px 10px;
+}
+
+button selected {
+    background-color: @surface-hi;
+    text-color:       @fg;
+}
+
+textbox {
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+message {
+    background-color: @surface;
+    text-color:       @fg;
+    border-radius:    6px;
+    padding:          8px 10px;
+}
+
+error {
+    background-color: @urgent;
+    text-color:       @bg;
+    border-radius:    6px;
+    padding:          6px 10px;
+}

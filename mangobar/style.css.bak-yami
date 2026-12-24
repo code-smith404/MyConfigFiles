@@ -1,0 +1,135 @@
+/* Yami-inspired mangobar style
+ * Palette (blood-ish): dark graphite + single red accent, hard edges, pixel vibe
+ */
+
+* {
+    font-family: "CozetteVector", "Tiny5", "Terminus", "Unifont", "monospace";
+    font-size: 13px;
+    font-weight: normal;
+    color: #f0ece4;
+    background-color: #1b1b1b;
+    padding: 0px 8px;
+    margin: 2px 1px;
+    border-radius: 0px;
+}
+
+#bar {
+    background: #141414;
+    margin: 0px 0px;
+    padding: 2px 4px;
+}
+
+#bar.sel {
+    background: #141414;
+}
+
+/* Tags/workspaces: blocky pills */
+#tags {
+    padding: 0px 7px;
+    margin: 2px 2px;
+    background-color: #1b1b1b;
+    color: #a8a49e;
+    border-radius: 0px;
+}
+
+#tags.active {
+    background-color: #c94a4a;
+    color: #141414;
+}
+
+#tags.occupied {
+    background-color: #232323;
+    color: #f0ece4;
+}
+
+#tags.urgent {
+    background-color: #ef5e5e;
+    color: #141414;
+}
+
+#tags.empty {
+    background-color: #1b1b1b;
+    color: #7a7772;
+}
+
+#overview {
+    background-color: #c94a4a;
+    color: #141414;
+}
+
+#layout {
+    background-color: #232323;
+    color: #d95c5c;
+    min-width: 28px;
+    margin: 2px 2px;
+}
+
+#title {
+    background-color: #1b1b1b;
+    color: #d8d3cb;
+    min-width: 120px;
+}
+
+/* Right-side modules */
+#clock,
+#clock.date,
+#cpu,
+#mem,
+#brightness,
+#volume,
+#network,
+#keymode,
+#keyboardlayout,
+#tray {
+    background-color: #232323;
+    color: #f0ece4;
+    padding: 0px 8px;
+    margin: 2px 2px;
+    border-radius: 0px;
+}
+
+#clock {
+    background-color: #c94a4a;
+    color: #141414;
+}
+
+#clock.date {
+    background-color: #2a2a2a;
+    color: #f0ece4;
+}
+
+#network.disconnected {
+    background-color: #3a1f1f;
+    color: #f0b4b4;
+}
+
+#network.wifi {
+    background-color: #232323;
+    color: #f0ece4;
+}
+
+#network.ethernet {
+    background-color: #232323;
+    color: #f0ece4;
+}
+
+#tray {
+    background-color: #1b1b1b;
+    padding: 0px 6px;
+}
+
+/* menu popup (if shown) */
+menu {
+    background-color: #141414;
+    border-color: #3a3a3a;
+    border-radius: 0px;
+    font-size: 13px;
+}
+menuitem {
+    color: #f0ece4;
+    background-color: #141414;
+}
+menuitem:hover {
+    color: #141414;
+    background-color: #c94a4a;
+}

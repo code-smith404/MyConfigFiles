@@ -1,0 +1,48 @@
+2026/12/22-15:06:20.388 aab Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/22-15:06:20.389 aab Recovering log #101
+2026/12/22-15:06:20.483 aab Reusing old log /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000101.log 
+2026/12/22-15:08:58.439 aac Level-0 table #106: started
+2026/12/22-15:08:58.644 aac Level-0 table #106: 1586117 bytes OK
+2026/12/22-15:08:58.655 aac Delete type=0 #101
+2026/12/22-15:24:06.530 aac Compacting 1@1 + 1@2 files
+2026/12/22-15:24:06.745 aac Generated table #107@1: 688 keys, 69822 bytes
+2026/12/22-15:24:06.745 aac Compacted 1@1 + 1@2 files => 69822 bytes
+2026/12/22-15:24:06.779 aac compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/22-15:24:06.780 aac Delete type=2 #106
+2026/12/22-15:24:06.780 aac Delete type=2 #103
+2026/12/22-15:24:45.469 aac Level-0 table #109: started
+2026/12/22-15:24:45.535 aac Level-0 table #109: 1028531 bytes OK
+2026/12/22-15:24:45.542 aac Delete type=0 #105
+2026/12/22-15:27:40.261 aac Compacting 1@1 + 1@2 files
+2026/12/22-15:27:40.276 aac Generated table #110@1: 706 keys, 81644 bytes
+2026/12/22-15:27:40.276 aac Compacted 1@1 + 1@2 files => 81644 bytes
+2026/12/22-15:27:40.279 aac compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/22-15:27:40.279 aac Delete type=2 #107
+2026/12/22-15:27:40.279 aac Delete type=2 #109
+2026/12/22-16:38:36.324 aab Level-0 table #112: started
+2026/12/22-16:38:36.407 aab Level-0 table #112: 1474484 bytes OK
+2026/12/22-16:38:36.412 aab Delete type=0 #108
+2026/12/22-16:38:54.560 aab Compacting 1@1 + 1@2 files
+2026/12/22-16:38:54.603 aab Generated table #113@1: 736 keys, 95704 bytes
+2026/12/22-16:38:54.603 aab Compacted 1@1 + 1@2 files => 95704 bytes
+2026/12/22-16:38:54.608 aab compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/22-16:38:54.609 aab Delete type=2 #112
+2026/12/22-16:38:54.609 aab Delete type=2 #110
+2026/12/22-16:56:32.593 aac Level-0 table #115: started
+2026/12/22-16:56:32.675 aac Level-0 table #115: 1183080 bytes OK
+2026/12/22-16:56:32.682 aac Delete type=0 #111
+2026/12/22-17:33:41.056 aac Compacting 1@1 + 1@2 files
+2026/12/22-17:33:41.105 aac Generated table #116@1: 748 keys, 73374 bytes
+2026/12/22-17:33:41.105 aac Compacted 1@1 + 1@2 files => 73374 bytes
+2026/12/22-17:33:41.112 aac compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/22-17:33:41.113 aac Delete type=2 #115
+2026/12/22-17:33:41.113 aac Delete type=2 #113
+2026/12/22-17:34:24.324 aac Level-0 table #118: started
+2026/12/22-17:34:24.516 aac Level-0 table #118: 1116838 bytes OK
+2026/12/22-17:34:24.520 aac Delete type=0 #114
+2026/12/22-17:39:48.459 aac Compacting 1@1 + 1@2 files
+2026/12/22-17:39:48.496 aac Generated table #119@1: 767 keys, 83102 bytes
+2026/12/22-17:39:48.496 aac Compacted 1@1 + 1@2 files => 83102 bytes
+2026/12/22-17:39:48.509 aac compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/22-17:39:48.509 aac Delete type=2 #118
+2026/12/22-17:39:48.509 aac Delete type=2 #116

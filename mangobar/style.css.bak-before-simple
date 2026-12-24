@@ -1,0 +1,157 @@
+/* =========================================================
+ * mangobar - yami look · preset "dusk"
+ *
+ * Flat graphite strip, square corners, one accent.
+ * Pixel font: Tiny5 (yami's shell font). Labels are plain words
+ * (cpu / mem / vol / lck / bat) instead of Nerd Font icons,
+ * because Tiny5 has no icon glyphs.
+ *
+ * mangobar's CSS subset supports only: color, background(-color),
+ * padding, margin, border-radius, min-width and the global font-*
+ * settings. No borders, no opacity, no per-module font sizes.
+ * Colours: #RRGGBB or #RRGGBBAA (alpha last).
+ * ========================================================= */
+
+@define-color bg          #0d0a0f;
+@define-color panel       #151019;
+@define-color surface     #1f1925;
+@define-color surface_hi  #2c2335;
+@define-color border      #382759;
+@define-color accent      #8a5cf0;
+@define-color deep        #563a96;
+@define-color bright      #ba9bff;
+@define-color selection   #52378b;
+@define-color warn        #ffaa28;
+@define-color text        #e6dee5;
+@define-color text_dim    #8c7d8f;
+@define-color text_faint  #615362;
+@define-color text_hi     #ffffff;
+
+/* ---------- global ---------- */
+* {
+    font-family: "Tiny5";
+    font-size: 15px;
+    font-weight: normal;
+    color: @text_dim;
+    background-color: none;
+    padding: 0px 6px;
+    margin: 0px;
+    border-radius: 0px;
+}
+
+/* ---------- the strip itself ----------
+ * graphite at ~78 %, same glass value as yami's panels. mangowm blurs the
+ * wallpaper behind the bar (blur_layer = 1), so it reads as dark glass
+ * over the dot grid. Change the trailing "c7" (alpha) for more/less see-through. */
+#bar {
+    background-color: #0d0a0fc7;
+    margin: 0px;
+    padding: 0px 8px;
+}
+#bar.sel {
+    background-color: #0d0a0fc7;
+}
+
+/* ---------- workspaces: square pixel blocks ----------
+ * active   = accent fill, white digit
+ * occupied = raised graphite, light digit
+ * empty    = recessed panel block, faint digit
+ * urgent   = warning amber */
+#tags {
+    background-color: @panel;
+    color: @text_faint;
+    padding: 0px 10px;
+    margin: 0px 2px;
+    min-width: 8px;
+}
+#tags.empty {
+    background-color: @panel;
+    color: @text_faint;
+}
+#tags.occupied {
+    background-color: @surface_hi;
+    color: @text;
+}
+#tags.active {
+    background-color: @accent;
+    color: @text_hi;
+    font-weight: bold;
+}
+#tags.urgent {
+    background-color: @warn;
+    color: @bg;
+}
+#tags:hover {
+    background-color: @border;
+    color: @text_hi;
+}
+
+#overview {
+    background-color: @accent;
+    color: @text_hi;
+    font-weight: bold;
+}
+
+/* ---------- focused window title ---------- */
+#title {
+    background-color: none;
+    color: @text_dim;
+    padding: 0px 10px;
+}
+
+/* ---------- clock: light time, quiet date ---------- */
+#clock {
+    background-color: none;
+    color: @text;
+    padding: 0px 6px;
+}
+#clock.date {
+    background-color: none;
+    color: @text_dim;
+    padding: 0px 6px;
+}
+
+/* ---------- status readouts ---------- */
+#cpu,
+#mem,
+#network,
+#volume,
+#brightness {
+    background-color: none;
+    color: @text_dim;
+}
+#network.connected {
+    color: @text_dim;
+}
+#network.disconnected {
+    color: @warn;
+}
+#battery {
+    background-color: none;
+    color: @text;
+}
+#tray {
+    background-color: none;
+    padding: 0px 4px;
+}
+#layout {
+    background-color: none;
+    color: @text_dim;
+    min-width: 20px;
+}
+
+/* ---------- right-click menu ---------- */
+menu {
+    background-color: @panel;
+    border-color: @border;
+    border-radius: 0px;
+    font-size: 15px;
+}
+menuitem {
+    color: @text;
+    background-color: @panel;
+}
+menuitem:hover {
+    background-color: @accent;
+    color: @text_hi;
+}

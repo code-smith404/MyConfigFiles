@@ -1,0 +1,51 @@
+# name: 'dusk'
+# Palette matched to the yami "dusk" look (foot / mangowm / mangobar).
+
+[dark]
+# preferred_background: 0d0a0f
+
+# Syntax highlighting
+fish_color_normal e6dee5
+fish_color_command ba9bff
+fish_color_builtin 8799cf
+fish_color_function ba9bff
+fish_color_keyword ba7ecf
+fish_color_param e6dee5
+fish_color_option deb182
+fish_color_quote 9ec0a3
+fish_color_redirection 7fb0c5
+fish_color_operator 7fb0c5
+fish_color_end 8c7d8f
+fish_color_escape ffaa28
+fish_color_comment 615362 --italics
+fish_color_error ff5a4c --bold
+fish_color_cancel ff5a4c
+fish_color_autosuggestion 615362 --italics
+fish_color_selection ffffff --background=52378b --bold
+fish_color_search_match ffffff --background=563a96
+fish_color_valid_path --underline
+fish_color_history_current --bold
+
+# Default prompt colors (tide drives the actual prompt, kept coherent anyway)
+fish_color_cwd ba9bff
+fish_color_cwd_root ff5a4c
+fish_color_user 9ec0a3
+fish_color_host ba9bff
+fish_color_host_remote deb182
+fish_color_status ff5a4c
+fish_color_gray 8c7d8f
+
+# Pager / tab-completion menu
+fish_pager_color_background --background=0d0a0f
+fish_pager_color_progress 8c7d8f --italics
+fish_pager_color_prefix ba9bff --bold
+fish_pager_color_completion e6dee5
+fish_pager_color_description 8c7d8f --italics
+fish_pager_color_secondary_background --background=131018
+fish_pager_color_secondary_prefix ba9bff
+fish_pager_color_secondary_completion e6dee5
+fish_pager_color_secondary_description 8c7d8f --italics
+fish_pager_color_selected_background --background=2c2335
+fish_pager_color_selected_prefix ffaa28 --bold
+fish_pager_color_selected_completion ffffff --bold
+fish_pager_color_selected_description ba9bff --italics

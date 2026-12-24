@@ -1,0 +1,52 @@
+/* Yami-inspired GTK colors (best-effort, applies on many apps) */
+@define-color yami_bg #141414;
+@define-color yami_panel #1b1b1b;
+@define-color yami_surface #232323;
+@define-color yami_border #3a3a3a;
+@define-color yami_fg #e6e2da;
+@define-color yami_muted #9a9690;
+@define-color yami_accent #c94a4a;
+
+window, .background {
+  background-color: @yami_bg;
+  color: @yami_fg;
+}
+
+headerbar, .titlebar {
+  background: @yami_panel;
+  color: @yami_fg;
+  border-bottom: 2px solid @yami_border;
+  box-shadow: none;
+}
+
+button {
+  background: @yami_surface;
+  color: @yami_fg;
+  border: 1px solid @yami_border;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+button:hover { border-color: @yami_accent; }
+button:checked, button.suggested-action {
+  background: @yami_accent;
+  color: #141414;
+}
+
+entry, textview, treeview, .view {
+  background-color: @yami_panel;
+  color: @yami_fg;
+  border-radius: 0;
+}
+
+selection, *:selected {
+  background-color: @yami_accent;
+  color: #141414;
+}
+
+tooltip {
+  background-color: @yami_panel;
+  color: @yami_fg;
+  border: 1px solid @yami_accent;
+  border-radius: 0;
+}

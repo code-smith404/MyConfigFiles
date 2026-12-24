@@ -1,0 +1,18 @@
+2026/12/18-19:05:39.413 1f64 Creating DB /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_www.reddit.com_0.indexeddb.leveldb since it was missing.
+2026/12/18-19:05:39.428 1f64 Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_www.reddit.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/18-19:05:41.633 1f64 Level-0 table #5: started
+2026/12/18-19:05:41.641 1f64 Level-0 table #5: 37510 bytes OK
+2026/12/18-19:05:41.652 1f64 Delete type=0 #3
+2026/12/18-19:05:41.653 1f68 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/18-19:10:32.594 1f65 Level-0 table #7: started
+2026/12/18-19:10:32.772 1f65 Level-0 table #7: 15675 bytes OK
+2026/12/18-19:10:33.159 1f65 Delete type=0 #4
+2026/12/18-19:10:33.160 1f65 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/12/18-19:10:33.160 1f65 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x02\x1f\x01\x00\x00\x04\x02\x01\x00\x01\x0c\x00m\x00.\x00p\x00u\x00s\x00h\x00_\x00r\x00u\x00l\x00e\x00s' @ 803 : 1
+2026/12/18-19:10:33.160 1f65 Compacting 1@1 + 1@2 files
+2026/12/18-19:10:33.739 1f65 Generated table #8@1: 113 keys, 4159 bytes
+2026/12/18-19:10:33.739 1f65 Compacted 1@1 + 1@2 files => 4159 bytes
+2026/12/18-19:10:33.937 1f65 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/18-19:10:33.937 1f65 Delete type=2 #7
+2026/12/18-19:10:33.937 1f65 Delete type=2 #5
+2026/12/18-19:10:33.938 1f65 Manual compaction at level-1 from '\x00\x03\x02\x1f\x01\x00\x00\x04\x02\x01\x00\x01\x0c\x00m\x00.\x00p\x00u\x00s\x00h\x00_\x00r\x00u\x00l\x00e\x00s' @ 803 : 1 .. (end); will stop at (end)

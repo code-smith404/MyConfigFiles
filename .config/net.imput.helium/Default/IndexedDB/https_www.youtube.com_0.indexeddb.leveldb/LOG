@@ -1,0 +1,57 @@
+2026/12/23-18:07:33.589 5d9 Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/23-18:07:33.589 5d9 Recovering log #117
+2026/12/23-18:07:33.718 5d9 Reusing old log /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000117.log 
+2026/12/23-18:07:59.428 5d9 Level-0 table #122: started
+2026/12/23-18:07:59.589 5d9 Level-0 table #122: 1745441 bytes OK
+2026/12/23-18:07:59.596 5d9 Delete type=0 #117
+2026/12/23-18:09:03.395 5d9 Compacting 1@1 + 1@2 files
+2026/12/23-18:09:03.434 5d9 Generated table #123@1: 795 keys, 86170 bytes
+2026/12/23-18:09:03.434 5d9 Compacted 1@1 + 1@2 files => 86170 bytes
+2026/12/23-18:09:03.438 5d9 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/23-18:09:03.438 5d9 Delete type=2 #122
+2026/12/23-18:09:03.438 5d9 Delete type=2 #119
+2026/12/23-18:18:39.822 5d9 Level-0 table #125: started
+2026/12/23-18:18:40.008 5d9 Level-0 table #125: 1249863 bytes OK
+2026/12/23-18:18:40.013 5d9 Delete type=0 #121
+2026/12/23-18:24:13.117 5d8 Compacting 1@1 + 1@2 files
+2026/12/23-18:24:13.182 5d8 Generated table #126@1: 812 keys, 76909 bytes
+2026/12/23-18:24:13.182 5d8 Compacted 1@1 + 1@2 files => 76909 bytes
+2026/12/23-18:24:13.187 5d8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/23-18:24:13.188 5d8 Delete type=2 #125
+2026/12/23-18:24:13.188 5d8 Delete type=2 #123
+2026/12/23-19:07:07.492 5d9 Level-0 table #128: started
+2026/12/23-19:07:07.578 5d9 Level-0 table #128: 1280045 bytes OK
+2026/12/23-19:07:07.589 5d9 Delete type=0 #124
+2026/12/23-19:07:18.885 5d9 Compacting 1@1 + 1@2 files
+2026/12/23-19:07:18.910 5d9 Generated table #129@1: 836 keys, 83672 bytes
+2026/12/23-19:07:18.910 5d9 Compacted 1@1 + 1@2 files => 83672 bytes
+2026/12/23-19:07:18.914 5d9 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/23-19:07:18.915 5d9 Delete type=2 #128
+2026/12/23-19:07:18.915 5d9 Delete type=2 #126
+2026/12/23-19:13:33.350 5d9 Level-0 table #131: started
+2026/12/23-19:13:33.555 5d9 Level-0 table #131: 1181736 bytes OK
+2026/12/23-19:13:33.559 5d9 Delete type=0 #127
+2026/12/23-19:27:23.178 5d9 Compacting 1@1 + 1@2 files
+2026/12/23-19:27:23.224 5d9 Generated table #132@1: 857 keys, 83798 bytes
+2026/12/23-19:27:23.224 5d9 Compacted 1@1 + 1@2 files => 83798 bytes
+2026/12/23-19:27:23.236 5d9 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/23-19:27:23.237 5d9 Delete type=2 #131
+2026/12/23-19:27:23.237 5d9 Delete type=2 #129
+2026/12/23-19:38:09.376 5d9 Level-0 table #134: started
+2026/12/23-19:38:09.451 5d9 Level-0 table #134: 1314651 bytes OK
+2026/12/23-19:38:09.455 5d9 Delete type=0 #130
+2026/12/23-19:38:26.757 5d9 Compacting 1@1 + 1@2 files
+2026/12/23-19:38:26.775 5d9 Generated table #135@1: 887 keys, 102295 bytes
+2026/12/23-19:38:26.775 5d9 Compacted 1@1 + 1@2 files => 102295 bytes
+2026/12/23-19:38:26.779 5d9 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/23-19:38:26.779 5d9 Delete type=2 #134
+2026/12/23-19:38:26.779 5d9 Delete type=2 #132
+2026/12/23-20:13:27.159 5d9 Level-0 table #137: started
+2026/12/23-20:13:27.248 5d9 Level-0 table #137: 1799021 bytes OK
+2026/12/23-20:13:27.252 5d9 Delete type=0 #133
+2026/12/23-20:44:37.750 5d9 Compacting 1@1 + 1@2 files
+2026/12/23-20:44:37.768 5d9 Generated table #138@1: 901 keys, 119894 bytes
+2026/12/23-20:44:37.768 5d9 Compacted 1@1 + 1@2 files => 119894 bytes
+2026/12/23-20:44:37.771 5d9 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/23-20:44:37.772 5d9 Delete type=2 #135
+2026/12/23-20:44:37.772 5d9 Delete type=2 #137

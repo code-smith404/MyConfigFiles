@@ -1,0 +1,7 @@
+2026/12/23-20:22:02.139 5d8 Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_gemini.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/23-20:22:02.139 5d8 Recovering log #3
+2026/12/23-20:22:02.143 5d8 Reusing old log /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_gemini.google.com_0.indexeddb.leveldb/000003.log 
+2026/12/23-20:40:48.089 5d8 Level-0 table #5: started
+2026/12/23-20:40:48.100 5d8 Level-0 table #5: 118317 bytes OK
+2026/12/23-20:40:48.104 5d8 Delete type=0 #3
+2026/12/23-20:40:48.104 5d8 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

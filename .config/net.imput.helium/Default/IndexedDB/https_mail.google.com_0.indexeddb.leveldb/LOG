@@ -1,0 +1,7 @@
+2026/12/22-10:59:27.110 4b3b Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/22-10:59:27.111 4b3b Recovering log #3
+2026/12/22-10:59:27.111 4b3b Reusing old log /home/code_smith/.config/net.imput.helium/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000003.log 
+2026/12/22-11:09:46.057 4b2a Level-0 table #5: started
+2026/12/22-11:09:46.068 4b2a Level-0 table #5: 9978 bytes OK
+2026/12/22-11:09:46.074 4b2a Delete type=0 #3
+2026/12/22-11:09:46.074 4b2a Manual compaction at level-0 from (begin) .. (end); will stop at (end)

@@ -1,0 +1,6 @@
+2026/12/20-15:12:08.331 380e Creating DB /home/code_smith/.config/net.imput.helium/Default/WebStorage/22/IndexedDB/indexeddb.leveldb since it was missing.
+2026/12/20-15:12:08.342 380e Reusing MANIFEST /home/code_smith/.config/net.imput.helium/Default/WebStorage/22/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/12/20-15:12:08.364 380e Level-0 table #5: started
+2026/12/20-15:12:08.368 380e Level-0 table #5: 1183 bytes OK
+2026/12/20-15:12:08.372 380e Delete type=0 #3
+2026/12/20-15:12:08.372 380e Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,19 @@
+/* rofi - clean, minimal launcher matching mangobar's "dusk" palette */
+
+configuration {
+    font:                    "Terminess Nerd Font Mono 12";
+    icon-theme:              "hicolor";
+    show-icons:              true;
+    drun-display-format:     "{name}";
+    display-drun:            "Apps";
+    display-run:             "Run";
+    display-window:          "Windows";
+    modi:                    "drun,run,window";
+    matching:                "normal";
+    sort:                    true;
+    case-sensitive:          false;
+    cycle:                   true;
+    hover-select:            true;
+}
+
+@theme "theme.rasi"

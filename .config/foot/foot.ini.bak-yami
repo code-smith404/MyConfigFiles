@@ -1,0 +1,39 @@
+[main]
+# Readable pixel font first, then Tiny5, then monospace fallback
+font=CozetteVector:size=13, Tiny5:size=14, Adwaita Mono:size=12
+font-bold=CozetteVector:size=13:style=Bold, Tiny5:size=14, Adwaita Mono:size=12:style=Bold
+font-italic=CozetteVector:size=13, Tiny5:size=14, Adwaita Mono:size=12
+line-height=18px
+pad=10x10
+dpi-aware=no
+
+[cursor]
+style=block
+blink=no
+
+[colors-dark]
+cursor=141414 c94a4a
+background=141414
+foreground=f0ece4
+selection-foreground=141414
+selection-background=c94a4a
+
+# normal (high-contrast, Yami-blood-ish)
+regular0=1a1a1a
+regular1=d95c5c
+regular2=9ab06a
+regular3=e0c06a
+regular4=86a8cc
+regular5=c08aaa
+regular6=86c0b8
+regular7=f0ece4
+
+# bright
+bright0=6a6763
+bright1=ff6f6f
+bright2=b4cc84
+bright3=f2d888
+bright4=a4c4e8
+bright5=d8a8c8
+bright6=a4ddd4
+bright7=ffffff
